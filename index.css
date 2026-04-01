@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #ecb613;
+    --color-socrates-blue: #1754cf;
+    --color-wisdom-gold: #e6a219;
+    --color-gold: #e6a219;
+    --color-charcoal: #2d2d2d;
+    --color-reflect-orange: #cf5417;
+    --color-background-light: #f8f8f6;
+    --color-background-dark: #221d10;
+    --color-text-main-light: #181511;
+    --color-text-main-dark: #f0efe9;
+    --color-socratic: #1754cf;
+
+    --font-display: "Newsreader", serif;
+    --font-serif: "Newsreader", serif;
+    --font-sans: "Inter", sans-serif;
+
+    --radius-xl: 1.5rem;
+    --radius-2xl: 2rem;
+    --radius-3xl: 3rem;
+
+    --animate-float: float 6s ease-in-out infinite;
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-15px);
+        }
+    }
+}
+
+@layer base {
+    body {
+        @apply font-sans bg-background-light text-text-main-light antialiased;
+    }
+}
+
+@layer components {
+    .serif {
+        @apply font-display italic;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-stone-200 rounded-full;
+}
+
+.fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

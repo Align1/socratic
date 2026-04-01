@@ -1,0 +1,17 @@
+{
+    "name": "Socratic",
+    "short_name": "Socratic",
+    "description": "A space for reflection, clarity, and the pursuit of wisdom.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f8f8f6",
+    "theme_color": "#ecb613",
+    "icons": [
+        {
+            "src": "/assets/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
